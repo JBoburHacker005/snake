@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Snake Game</title>
+    <link rel="icon" type="image/png" href="logo.png">
+    <link rel="shortcut icon" type="image/png" href="logo.png">
+    <link rel="apple-touch-icon" href="logo.png">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <div class="game-header">
+            <h1>Snake Game</h1>
+            <div class="score-board">
+                <div class="score-item">
+                    <span class="label">Ball:</span>
+                    <span id="score">0</span>
+                </div>
+                <div class="score-item">
+                    <span class="label">Rekord:</span>
+                    <span id="highScore">0</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="game-wrapper">
+            <div id="gameBoard" class="game-board-3d">
+                <!-- 3D o'yin maydoni -->
+            </div>
+        </div>
+
+        <div class="controls">
+            <div class="control-buttons">
+                <button id="startBtn" class="btn btn-primary">O'yinni Boshlash</button>
+                <button id="pauseBtn" class="btn btn-secondary" disabled>Pauza</button>
+                <button id="resetBtn" class="btn btn-danger">Qayta Boshlash</button>
+            </div>
+            <div class="instructions">
+                <p>🎮 Boshqaruv: W/A/S/D yoki ⬆️⬅️⬇️➡️ tugmalari</p>
+                <p>📱 Mobil: Ekrandagi tugmalar yoki sensor</p>
+            </div>
+            <div class="mobile-controls">
+                <div class="mobile-control-row">
+                    <button class="mobile-btn" data-direction="up">⬆️</button>
+                </div>
+                <div class="mobile-control-row">
+                    <button class="mobile-btn" data-direction="left">⬅️</button>
+                    <button class="mobile-btn" data-direction="down">⬇️</button>
+                    <button class="mobile-btn" data-direction="right">➡️</button>
+                </div>
+            </div>
+        </div>
+
+        <div id="gameOverModal" class="modal">
+            <div class="modal-content">
+                <h2>O'yin Tugadi!</h2>
+                <p>Yakuniy ball: <span id="finalScore">0</span></p>
+                <button id="restartBtn" class="btn btn-primary">Qayta O'ynash</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
